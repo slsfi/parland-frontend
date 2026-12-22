@@ -8,11 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-granska.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([cb09318](https://github.com/slsfi/parland-frontend/commit/cb09318fced9f55dabcaf201915588985c3da7bc))
+- Nginx: set real IP from trusted upstream proxy. ([d7d6297](https://github.com/slsfi/parland-frontend/commit/d7d6297e4d9a47ed5b1396bc9f8790db1be72267))
+- Lower SSR rate limit limit to 60 requests per minute. ([e01056e](https://github.com/slsfi/parland-frontend/commit/e01056eafaf97249a9d48778c3f902eed8841901))
 
 
 
@@ -2204,6 +2208,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-granska.1]: https://github.com/slsfi/parland-frontend/compare/4.2.1-granska.1...4.3.1-granska.1
 [4.2.1-granska.1]: https://github.com/slsfi/parland-frontend/compare/4.1.0-granska.1...4.2.1-granska.1
 [4.1.0-granska.1]: https://github.com/slsfi/parland-frontend/compare/4.0.0-granska.1...4.1.0-granska.1
 [4.0.0-granska.1]: https://github.com/slsfi/parland-frontend/compare/3.1.1-granska.1...4.0.0-granska.1
